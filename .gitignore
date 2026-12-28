@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.zarr/
+*.npy
+*.npz
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+upload_to_hf.py
+*.bak
+HF_MODEL_CARD.md

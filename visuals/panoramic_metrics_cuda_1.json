@@ -1,0 +1,38 @@
+{
+  "PHerc0306B_w074": {
+    "name": "PHerc0306B_w074",
+    "scroll": "PHerc0306B",
+    "phys_mm": 8.29,
+    "gt_key": "reader_v4",
+    "pr_auc": 0.4159,
+    "best_f1": 0.4366,
+    "best_f05": 0.3892,
+    "pearson": 0.236,
+    "sharp4": 2.17,
+    "sharp6": 2.97,
+    "baselines_pr_auc": {
+      "ink9um": 0.6287,
+      "reader_v3": 0.8891
+    },
+    "out_png": "/home/utente/vesuvius-work/submission_package/visuals/panoramic_PHerc0306B_w074.png",
+    "elapsed_sec": 643.5
+  },
+  "PHerc0343_w047_w048": {
+    "name": "PHerc0343_w047_w048",
+    "scroll": "PHerc0343",
+    "phys_mm": 8.29,
+    "gt_key": "reader_v4",
+    "pr_auc": 0.7714,
+    "best_f1": 0.7028,
+    "best_f05": 0.7168,
+    "pearson": 0.6273,
+    "sharp4": 2.43,
+    "sharp6": 3.59,
+    "baselines_pr_auc": {
+      "ink9um": 0.7398,
+      "reader_v3": 0.9051
+    },
+    "out_png": "/home/utente/vesuvius-work/submission_package/visuals/panoramic_PHerc0343_w047_w048.png",
+    "elapsed_sec": 609.4
+  }
+}
